@@ -202,7 +202,7 @@ document.querySelector('#contactForm').addEventListener('submit', (event) => {
     `Requirement: ${fields.message || 'Not provided'}`
   ].join('\n');
 
-  if (CONTACT_EMAIL === 'YOUR-EMAIL@example.com') {
+  if (CONTACT_EMAIL === 'patelpoultryandveterinarysolut@gmail.com') {
     document.querySelector('#formStatus').textContent = 'Form validated successfully. Add BPM’s real email in js/app.js to enable email hand-off. No details were sent.';
     showToast('Enquiry form validated — email not configured yet.');
     return;
